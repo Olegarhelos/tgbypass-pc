@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Build & downloaded binaries
+pc_app/bin/
+pc_app/build/
+pc_app/dist/
+pc_app/*.spec
+build/
+dist/
+*.manifest
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
